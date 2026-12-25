@@ -1,0 +1,13 @@
+{
+  "field_name": "Lahan Contoh Ciherang",
+  "lat": -6.9,
+  "start_doy": 330,
+  "area_ha": 2.5,
+  "field_capacity": 0.38,
+  "wilting_point": 0.2,
+  "root_depth_m": 0.55,
+  "mad": 0.45,
+  "pump_flow_m3h": 18.0,
+  "rain_prob": 0.4,
+  "kc_mid": 1.1
+}
